@@ -28,7 +28,7 @@
     return b;
   }
 
-  /* 题库分区切换（默认分区仍是原来的等级认定题库） */
+  /* 题库分区切换（默认分区为机构题库） */
   function renderSetChips() {
     var box = document.getElementById('setChips');
     if (!box) return;

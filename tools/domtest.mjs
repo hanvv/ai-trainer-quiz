@@ -84,7 +84,11 @@ const click = (el) => el && el.dispatchEvent(new el.ownerDocument.defaultView.Mo
 /* ============================================================ 首页 */
 console.log('\n[首页 index.html]');
 {
-  const w = await run('index.html');
+  // 显式选等级认定题库，保持本组断言原意（默认分区在后面单独验证）
+  const seedLv = (win) => win.localStorage.setItem('qz.settings.v1', JSON.stringify({
+    instant: true, showExp: true, shuffleOpts: false, theme: 'auto', set: ''
+  }));
+  const w = await run('index.html', seedLv);
   check('题库总数渲染为 2246', text(w, '#totalNum') === '2246', text(w, '#totalNum'));
   check('级别按钮 2 个', qa(w, '#levelChips .chip').length === 2);
   check('题型按钮 3 个', qa(w, '#typeChips .chip').length === 3);
@@ -143,10 +147,17 @@ console.log('\n[首页 index.html]');
   check('随机模式会话已建立', !!s2 && s2.ids.length === 20 && s2.mode === 'random');
 
   // 题量选全部
-  const w3 = await run('index.html');
+  const w3 = await run('index.html', seedLv);
   click(qa(w3, '#countChips .chip')[4]);
   await tick();
   check('全部题量按钮文案正确', /2246/.test(text(w3, '#poolHint')), text(w3, '#poolHint'));
+
+  // 全新用户：默认进入机构题库
+  const fresh = await run('index.html');
+  check('默认分区是机构题库（900 题）', text(fresh, '#totalNum') === '900', text(fresh, '#totalNum'));
+  check('默认分区 chip 高亮机构题库',
+    qa(fresh, '#setChips .chip')[0].getAttribute('aria-pressed') === 'true');
+  check('默认分区来源表显示机构答案', /机构题库自带答案/.test(text(fresh, '#srcTable')), text(fresh, '#srcTable'));
 }
 
 /* ============================================================ 答题页 */
@@ -160,10 +171,13 @@ console.log('\n[答题页 practice.html]');
   const multiQ = all.find((x) => x.type === 'multi' && x.ans.length === 3);
   ids = [singleQ.id, judgeQ.id, multiQ.id];
   const w2 = await run('practice.html', (win) => {
+    win.localStorage.setItem('qz.settings.v1', JSON.stringify({
+      instant: true, showExp: true, shuffleOpts: false, theme: 'auto', set: ''
+    }));
     win.localStorage.setItem('qz.session.v1', JSON.stringify({
       ids, idx: 0, picks: {}, graded: {}, optOrder: {},
       mode: 'order', filters: { levels: [3, 4], types: ['judge', 'single', 'multi'] },
-      startedAt: Date.now(), finished: false
+      set: '', startedAt: Date.now(), finished: false
     }));
   });
   const q0 = w2.Bank.byId(ids[0]);
@@ -241,12 +255,12 @@ console.log('\n[答题页 practice.html]');
   // 回归：老会话（无 optOrder 字段）+ 开启打乱选项，必须正常渲染
   const wLegacy = await run('practice.html', (win) => {
     win.localStorage.setItem('qz.settings.v1', JSON.stringify({
-      instant: true, showExp: true, shuffleOpts: true, theme: 'auto'
+      instant: true, showExp: true, shuffleOpts: true, theme: 'auto', set: ''
     }));
     win.localStorage.setItem('qz.session.v1', JSON.stringify({
       ids, idx: 0, picks: {}, graded: {},
       mode: 'order', filters: { levels: [3, 4], types: ['judge', 'single', 'multi'] },
-      startedAt: Date.now(), finished: false
+      set: '', startedAt: Date.now(), finished: false
     }));
   });
   check('老会话缺 optOrder 开启打乱仍渲染题干', text(wLegacy, '#stem') === q0.stem, text(wLegacy, '#stem'));
@@ -315,7 +329,7 @@ console.log('\n[题库分区与老数据兼容 index.html]');
   const setChips = () => qa(w, '#setChips .chip');
   const chipByTitle = (name) => setChips().find((b) => b.textContent.indexOf(name) >= 0);
 
-  check('默认分区题量仍是 2246', text(w, '#totalNum') === '2246', text(w, '#totalNum'));
+  check('无分区偏好的用户默认进机构题库', text(w, '#totalNum') === '900', text(w, '#totalNum'));
   check('分区入口 4 个', setChips().length === 4, String(setChips().length));
   check('老统计键升级后逐字节不变', w.localStorage.getItem('qz.stats.v1') === legacyStats);
   check('老错题键升级后逐字节不变', w.localStorage.getItem('qz.wrong.v1') === legacyWrong);

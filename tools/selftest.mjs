@@ -54,7 +54,8 @@ function check(name, cond, extra = '') {
 }
 
 console.log('\n[1] 题库加载');
-const data = await Bank.load();
+// 明确加载等级认定题库，避免受默认分区调整影响
+const data = await Bank.useSet('');
 const qs = data.questions;
 check('题目总数 = ' + qs.length, qs.length > 2000);
 check('每题都有答案', qs.every((q) => !!q.ans));

@@ -1,13 +1,13 @@
-/* 题库层：支持多个分区（等级认定题库 / 大赛理论题库 / 精华题）。
+/* 题库层：支持多个分区（机构题库 / 等级认定题库 / 大赛理论题库 / 精华题）。
    旧接口（load/all/meta/byId/filter/countBy/build/sectionGroups/MODES）全部保持兼容：
-   老用户默认仍加载原来的 data/questions.json，行为与升级前完全一致。 */
+   已保存分区偏好的老用户维持原样，只有从未选过分区的用户才进入默认分区（机构题库）。 */
 window.Bank = (function () {
   'use strict';
 
   var SETS = [
+    { key: 'org', title: '机构题库', sub: '三级 · 带答案', files: ['data/questions-org.json'] },
     { key: '', title: '等级认定题库', sub: '三级 / 四级', files: ['data/questions.json'] },
     { key: 'n9', title: '大赛理论题库', sub: '第九届公开题库', files: ['data/questions-n9.json'] },
-    { key: 'org', title: '机构题库', sub: '三级 · 带答案', files: ['data/questions-org.json'] },
     {
       key: 'ess', title: '精华题', sub: '考纲精选',
       files: ['data/questions.json', 'data/questions-n9.json'],
@@ -34,9 +34,10 @@ window.Bank = (function () {
   }
 
   function savedKey() {
-    if (typeof Store === 'undefined' || !Store.settings) return '';
+    var fallback = SETS[0].key;   // 从未选过分区的用户进入默认分区
+    if (typeof Store === 'undefined' || !Store.settings) return fallback;
     var s = Store.settings();
-    return def(s.set) ? s.set : '';
+    return def(s.set) ? s.set : fallback;
   }
 
   function activeKey() {
@@ -130,7 +131,7 @@ window.Bank = (function () {
     });
   }
 
-  /* 兼容旧接口：加载当前分区（默认分区保持为等级认定题库） */
+  /* 兼容旧接口：加载当前分区（默认分区为机构题库） */
   function load() { return useSet(activeKey()); }
 
   /* 预加载所有分区的题目文件（错题本/收藏夹需要跨分区解析 id，不加载精华清单） */
