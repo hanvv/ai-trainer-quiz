@@ -238,7 +238,7 @@
 
   function renderSrcTable() {
     var counts = (meta && meta.answerSources) || {};
-    var order = ['official', 'consensus', 'reviewed', 'gz', 'ww', 'n9', 'ai'];
+    var order = ['official', 'consensus', 'reviewed', 'gz', 'ww', 'n9', 'org', 'ai'];
     var names = {
       official: '官方模拟卷答案',
       consensus: '多来源一致',
@@ -246,6 +246,7 @@
       gz: '第三方题库答案',
       ww: '第三方题库答案',
       n9: '大赛公开题库答案',
+      org: '机构题库自带答案',
       ai: 'AI 生成答案'
     };
     var rows = '';

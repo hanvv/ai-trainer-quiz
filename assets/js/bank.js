@@ -7,6 +7,7 @@ window.Bank = (function () {
   var SETS = [
     { key: '', title: '等级认定题库', sub: '三级 / 四级', files: ['data/questions.json'] },
     { key: 'n9', title: '大赛理论题库', sub: '第九届公开题库', files: ['data/questions-n9.json'] },
+    { key: 'org', title: '机构题库', sub: '三级 · 带答案', files: ['data/questions-org.json'] },
     {
       key: 'ess', title: '精华题', sub: '考纲精选',
       files: ['data/questions.json', 'data/questions-n9.json'],

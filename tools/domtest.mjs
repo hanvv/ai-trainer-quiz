@@ -313,9 +313,10 @@ console.log('\n[题库分区与老数据兼容 index.html]');
   });
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const setChips = () => qa(w, '#setChips .chip');
+  const chipByTitle = (name) => setChips().find((b) => b.textContent.indexOf(name) >= 0);
 
   check('默认分区题量仍是 2246', text(w, '#totalNum') === '2246', text(w, '#totalNum'));
-  check('分区入口 3 个', setChips().length === 3, String(setChips().length));
+  check('分区入口 4 个', setChips().length === 4, String(setChips().length));
   check('老统计键升级后逐字节不变', w.localStorage.getItem('qz.stats.v1') === legacyStats);
   check('老错题键升级后逐字节不变', w.localStorage.getItem('qz.wrong.v1') === legacyWrong);
   check('老收藏键升级后逐字节不变', w.localStorage.getItem('qz.fav.v1') === legacyFav);
@@ -323,7 +324,7 @@ console.log('\n[题库分区与老数据兼容 index.html]');
   check('升级未写入精华题进度键', w.localStorage.getItem('qz.ess.stats.v1') === null);
 
   // 切到大赛理论题库
-  click(setChips()[1]);
+  click(chipByTitle('大赛理论题库'));
   await wait(200);
   check('大赛题库题量 4423', text(w, '#totalNum') === '4423', text(w, '#totalNum'));
   check('大赛题库按 9 个知识域分组', qa(w, '#secGroups .sec-group').length === 9,
@@ -331,8 +332,19 @@ console.log('\n[题库分区与老数据兼容 index.html]');
   check('切分区不影响老进度键', w.localStorage.getItem('qz.stats.v1') === legacyStats);
   check('当前分区被记住', JSON.parse(w.localStorage.getItem('qz.settings.v1')).set === 'n9');
 
+  // 切到机构题库
+  click(chipByTitle('机构题库'));
+  await wait(200);
+  check('机构题库题量 900', text(w, '#totalNum') === '900', text(w, '#totalNum'));
+  check('机构题库按 5 章分组', qa(w, '#secGroups .sec-group').length === 5,
+    String(qa(w, '#secGroups .sec-group').length));
+  check('机构题库来源表显示机构答案', /机构题库自带答案/.test(q(w, '#srcTable').textContent),
+    text(w, '#srcTable'));
+  check('切机构题库不影响老进度键', w.localStorage.getItem('qz.stats.v1') === legacyStats);
+  check('机构分区被记住', JSON.parse(w.localStorage.getItem('qz.settings.v1')).set === 'org');
+
   // 切到精华题
-  click(setChips()[2]);
+  click(chipByTitle('精华题'));
   await wait(250);
   check('精华题量 1000', text(w, '#totalNum') === '1000', text(w, '#totalNum'));
   check('精华题按 9 个知识域分组', qa(w, '#secGroups .sec-group').length === 9,
@@ -404,6 +416,32 @@ console.log('\n[精华错题本 wrong.html]');
   check('精华重刷写入精华会话', !!sess && sess.scope === 'ess' && sess.set === 'ess');
   check('精华重刷会切到精华分区', JSON.parse(w.localStorage.getItem('qz.settings.v1') || '{}').set === 'ess');
   check('精华重刷不污染默认会话键', w.localStorage.getItem('qz.session.v1') === null);
+}
+
+/* ============================================================ 机构题库答题 */
+console.log('\n[机构题库答题 practice.html]');
+{
+  const orgQ = JSON.parse(read('data/questions-org.json')).questions;
+  const orgSingle = orgQ.find((q) => q.type === 'single');
+  const orgJudge = orgQ.find((q) => q.type === 'judge');
+  const w = await run('practice.html', (win) => {
+    win.localStorage.setItem('qz.settings.v1', JSON.stringify({
+      instant: true, showExp: true, shuffleOpts: false, theme: 'auto', set: 'org'
+    }));
+    win.localStorage.setItem('qz.session.v1', JSON.stringify({
+      ids: [orgSingle.id, orgJudge.id], idx: 0, picks: {}, graded: {}, optOrder: {},
+      mode: 'order', filters: { levels: [3], types: ['single', 'judge'] },
+      set: 'org', startedAt: Date.now(), finished: false
+    }));
+  });
+  check('机构题题干正确', text(w, '#stem') === orgSingle.stem, text(w, '#stem'));
+  check('机构题显示机构答案来源标签', /机构题库答案/.test(text(w, '#qmeta')), text(w, '#qmeta'));
+  const ansBtn = qa(w, '#options .opt').find((b) => b.dataset.key === orgSingle.ans);
+  click(ansBtn);
+  await tick();
+  check('按机构答案判分正确', /回答正确/.test(text(w, '#feedback')), text(w, '#feedback'));
+  check('机构题作答写入统计', !!JSON.parse(w.localStorage.getItem('qz.stats.v1'))[orgSingle.id]);
+  check('机构题 id 不与 L3 冲突', orgSingle.id.indexOf('ORG-') === 0);
 }
 
 console.log('\n页面脚本运行时错误：' + (jsErrors.length ? jsErrors.join(' | ') : '无'));
