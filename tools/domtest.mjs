@@ -237,6 +237,24 @@ console.log('\n[答题页 practice.html]');
   check('答对 2 题', text(w2, '#rRight') === '2');
   check('答错 1 题', text(w2, '#rWrong') === '1');
   check('列出本次错题', qa(w2, '#wrongList .list-item').length === 1);
+
+  // 回归：老会话（无 optOrder 字段）+ 开启打乱选项，必须正常渲染
+  const wLegacy = await run('practice.html', (win) => {
+    win.localStorage.setItem('qz.settings.v1', JSON.stringify({
+      instant: true, showExp: true, shuffleOpts: true, theme: 'auto'
+    }));
+    win.localStorage.setItem('qz.session.v1', JSON.stringify({
+      ids, idx: 0, picks: {}, graded: {},
+      mode: 'order', filters: { levels: [3, 4], types: ['judge', 'single', 'multi'] },
+      startedAt: Date.now(), finished: false
+    }));
+  });
+  check('老会话缺 optOrder 开启打乱仍渲染题干', text(wLegacy, '#stem') === q0.stem, text(wLegacy, '#stem'));
+  check('老会话缺 optOrder 选项正常显示', qa(wLegacy, '#options .opt').length === Object.keys(q0.opts).length);
+  const legacyAnsBtn = qa(wLegacy, '#options .opt').find((b) => b.dataset.key === q0.ans);
+  click(legacyAnsBtn);
+  await tick();
+  check('老会话打乱后点击正确答案仍判分', /回答正确/.test(text(wLegacy, '#feedback')), text(wLegacy, '#feedback'));
 }
 
 /* ============================================================ 错题本 */

@@ -465,6 +465,7 @@
       session.ids = session.ids.filter(function (id) { return !!Bank.byId(id); });
       if (!session.ids.length) { location.href = 'index.html'; return; }
       if (!session.graded) session.graded = {};
+      if (!session.optOrder) session.optOrder = {};
       if (session.idx >= session.ids.length) session.idx = session.ids.length - 1;
 
       el.barTitle.textContent = modeTitle(session);
