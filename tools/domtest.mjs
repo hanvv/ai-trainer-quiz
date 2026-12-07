@@ -60,7 +60,7 @@ function makeDom(page) {
     s.textContent = read(f);
     w.document.head.appendChild(s);
   }
-  const pageJs = { 'index.html': 'assets/js/home.js', 'practice.html': 'assets/js/practice.js', 'wrong.html': 'assets/js/wrong.js' }[page];
+  const pageJs = { 'index.html': 'assets/js/home.js', 'practice.html': 'assets/js/practice.js', 'wrong.html': 'assets/js/wrong.js', 'operation.html': 'assets/js/operation.js' }[page];
   return { dom, w, pageJs };
 }
 
@@ -456,6 +456,64 @@ console.log('\n[机构题库答题 practice.html]');
   check('按机构答案判分正确', /回答正确/.test(text(w, '#feedback')), text(w, '#feedback'));
   check('机构题作答写入统计', !!JSON.parse(w.localStorage.getItem('qz.stats.v1'))[orgSingle.id]);
   check('机构题 id 不与 L3 冲突', orgSingle.id.indexOf('ORG-') === 0);
+}
+
+/* ============================================================ 操作技能页 */
+console.log('\n[操作技能 operation.html]');
+{
+  const op = JSON.parse(read('data/operations.json'));
+  const w = await run('operation.html');
+  await new Promise((r) => setTimeout(r, 150));
+  check('操作题总数 40', text(w, '#opTotal') === String(op.meta.total), text(w, '#opTotal'));
+  check('评分细则合计正确',
+    text(w, '#opRubric') === String(op.questions.reduce((s, q) => s + q.rubric.length, 0)),
+    text(w, '#opRubric'));
+  check('模块筛选 9 个（含全部）', qa(w, '#groupChips .chip').length === 9,
+    String(qa(w, '#groupChips .chip').length));
+  check('题目卡片 40 张', qa(w, '#opList .op-card').length === 40,
+    String(qa(w, '#opList .op-card').length));
+
+  // 展开第一张卡片
+  click(qa(w, '#opList .op-head')[0]);
+  await tick();
+  check('展开后显示评分表', !!q(w, '#opList .op-card.open table.op-table'));
+  check('展开后显示素材下载链接', qa(w, '#opList .op-card.open .op-asset').length > 0);
+  check('展开后显示工作任务', (text(w, '#opList .op-card.open .op-block p') || '').length > 5);
+  const runLink = q(w, '#opList .op-card.open .op-run');
+  check('可运行题显示在线运行链接', !!runLink && /1\.1\.1%2F1\.1\.1\.ipynb/.test(runLink.getAttribute('href')),
+    runLink ? runLink.getAttribute('href') : '无');
+  check('在线运行链接新标签打开', runLink && runLink.getAttribute('target') === '_blank',
+    runLink ? runLink.getAttribute('target') : '无');
+
+  // 模块筛选
+  const chip32 = qa(w, '#groupChips .chip').find((b) => b.getAttribute('data-group') === '3.2');
+  click(chip32);
+  await tick();
+  check('筛选 3.2 后剩 5 题', qa(w, '#opList .op-card').length === 5,
+    String(qa(w, '#opList .op-card').length));
+  click(qa(w, '#opList .op-head')[0]);
+  await tick();
+  check('3.2 题显示 ONNX 本地运行提示而非在线链接',
+    !q(w, '#opList .op-card.open .op-run') && /ONNX/.test(text(w, '#opList .op-card.open .op-detail') || ''),
+    (text(w, '#opList .op-card.open .op-detail') || '').slice(-80));
+
+  // 无 notebook 的组（1.2）应显示“暂无”提示，且不给在线链接
+  const chip12 = qa(w, '#groupChips .chip').find((b) => b.getAttribute('data-group') === '1.2');
+  click(chip12);
+  await tick();
+  click(qa(w, '#opList .op-head')[0]);
+  await tick();
+  check('1.2 题显示暂无 notebook 提示而非在线链接',
+    !q(w, '#opList .op-card.open .op-run') && /暂无/.test(text(w, '#opList .op-card.open .op-detail') || ''),
+    (text(w, '#opList .op-card.open .op-detail') || '').slice(-80));
+
+  // 搜索（先切回全部，避免上一步的分组筛选残留）
+  click(qa(w, '#groupChips .chip')[0]);
+  await tick();
+  q(w, '#opSearch').value = '医疗';
+  q(w, '#opSearch').dispatchEvent(new w.Event('input', { bubbles: true }));
+  await tick();
+  check('搜索可过滤试题', qa(w, '#opList .op-card').length >= 1);
 }
 
 console.log('\n页面脚本运行时错误：' + (jsErrors.length ? jsErrors.join(' | ') : '无'));

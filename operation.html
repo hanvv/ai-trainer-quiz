@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="人工智能训练师（三级）操作技能复习题：40 道试题单与评分细则，附轻量实训素材。">
+<title>操作技能 · 人工智能训练师</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="icon-btn ghost" href="index.html" title="返回首页" style="padding:0 10px">←</a>
+    <h1>操作技能 · 三级</h1>
+    <span class="spacer"></span>
+    <button class="icon-btn ghost" data-theme-toggle title="切换深色模式">🌙</button>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="card hero">
+    <h1>操作技能复习题</h1>
+    <p>共 <span class="big" id="opTotal">—</span> 道试题 · 8 个模块 · <span id="opRubric">—</span> 条评分细则</p>
+    <p class="hint" style="margin-bottom:0">按试题单查阅任务要求、技能与评分细则，并可下载配套实训素材。操作题需手动练习，网站不自动判分。</p>
+  </section>
+
+  <section class="card">
+    <h2>模块筛选</h2>
+    <div class="chips" id="groupChips"></div>
+    <div class="op-search-row">
+      <input id="opSearch" type="search" placeholder="搜索试题名称 / 代码 / 关键词" autocomplete="off">
+    </div>
+  </section>
+
+  <div id="opList"></div>
+  <p class="hint" id="opEmpty" hidden style="text-align:center;padding:30px 0">没有匹配的试题。</p>
+
+  <p class="foot-note">
+    素材按轻量方案收录（代码框架 / 数据集 / 答题卷），大模型与图片素材需另行获取。<br>
+    试题版权归原始出题机构所有，本站仅用于个人学习练习。
+  </p>
+
+</div>
+
+<script src="assets/js/store.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/operation.js"></script>
+</body>
+</html>

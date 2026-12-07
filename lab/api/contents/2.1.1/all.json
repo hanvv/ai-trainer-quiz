@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-07T05:45:48.381720Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-07T02:12:58.469125Z",
+      "mimetype": "text/csv",
+      "name": "auto-mpg.csv",
+      "path": "2.1.1/auto-mpg.csv",
+      "size": 18108,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-07T05:45:48.381720Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-07T02:12:58.465125Z",
+      "mimetype": null,
+      "name": "2.1.1.ipynb",
+      "path": "2.1.1/2.1.1.ipynb",
+      "size": 2808,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-07T05:45:48.381720Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-07T05:45:48.381720Z",
+  "mimetype": null,
+  "name": "2.1.1",
+  "path": "2.1.1",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

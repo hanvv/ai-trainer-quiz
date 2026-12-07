@@ -1,0 +1,548 @@
+{
+  "contourpy": {
+    "releases": {
+      "1.3.3": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "9d648c0a5f10d14d0418ede3e83c2e84",
+            "sha256": "d1270323c10ab24141e40a854dcd407625cb4341c9b83301f1111e7db037b57f"
+          },
+          "downloads": -1,
+          "filename": "contourpy-1.3.3-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "9d648c0a5f10d14d0418ede3e83c2e84",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.11",
+          "size": 118875,
+          "upload_time": "2026-12-07T02:05:45.603601Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:45.603601Z",
+          "url": "./contourpy-1.3.3-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "cycler": {
+    "releases": {
+      "0.12.1": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "2627475dbdfafada0a5fa20b4a7cb1a5",
+            "sha256": "70682ba25f1503dde0d9d3d98a889480b42b903a5d863b0a7118bc4173aa02c8"
+          },
+          "downloads": -1,
+          "filename": "cycler-0.12.1-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "2627475dbdfafada0a5fa20b4a7cb1a5",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.8",
+          "size": 8321,
+          "upload_time": "2026-12-07T02:05:46.195612Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:46.195612Z",
+          "url": "./cycler-0.12.1-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "fonttools": {
+    "releases": {
+      "4.62.1": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "cea1d76121536ea6e11b09b49cac644a",
+            "sha256": "94f246abe8cd46f0695dc9256cde3966bc637b80148fe72a1e7b0e6623d62144"
+          },
+          "downloads": -1,
+          "filename": "fonttools-4.62.1-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "cea1d76121536ea6e11b09b49cac644a",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.10",
+          "size": 1152647,
+          "upload_time": "2026-12-07T02:05:49.307674Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:49.307674Z",
+          "url": "./fonttools-4.62.1-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "imbalanced-learn": {
+    "releases": {
+      "0.14.2": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "a5df960a7b043ffa1e1484b9507a6f9d",
+            "sha256": "f9b81c47231aa1e3a71a1e4b3cc85b42e3b14f85e3a36922f3323c4da23605ef"
+          },
+          "downloads": -1,
+          "filename": "imbalanced_learn-0.14.2-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "a5df960a7b043ffa1e1484b9507a6f9d",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.10",
+          "size": 236073,
+          "upload_time": "2026-12-07T02:12:44.424793Z",
+          "upload_time_iso_8601": "2026-12-07T02:12:44.424793Z",
+          "url": "./imbalanced_learn-0.14.2-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "joblib": {
+    "releases": {
+      "1.5.3": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "eb9d00d0f772e399f8d9d55277f1bed4",
+            "sha256": "9db651775f229d6f30f128f7c36c015aee26e414dd628b04d5bab5087f92e964"
+          },
+          "downloads": -1,
+          "filename": "joblib-1.5.3-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "eb9d00d0f772e399f8d9d55277f1bed4",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.9",
+          "size": 180317,
+          "upload_time": "2026-12-07T02:05:22.083139Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:22.083139Z",
+          "url": "./joblib-1.5.3-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "kiwisolver": {
+    "releases": {
+      "1.5.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "f59c0355ed66c7d98a9f5fc23d91e54b",
+            "sha256": "f8b19816e2cf8e36fc2adfabb60ad24dad422dfaffa6087173d829d9924fcc07"
+          },
+          "downloads": -1,
+          "filename": "kiwisolver-1.5.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "f59c0355ed66c7d98a9f5fc23d91e54b",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.10",
+          "size": 36616,
+          "upload_time": "2026-12-07T02:05:50.279693Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:50.279693Z",
+          "url": "./kiwisolver-1.5.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "matplotlib": {
+    "releases": {
+      "3.10.8": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "de2a5036e28a60eb01995acb554df111",
+            "sha256": "2d127e0fbdfdd139b90c2eb487950913771846991330460fce3b183ba79d8ddb"
+          },
+          "downloads": -1,
+          "filename": "matplotlib-3.10.8-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "de2a5036e28a60eb01995acb554df111",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.10",
+          "size": 6982033,
+          "upload_time": "2026-12-07T02:09:04.699772Z",
+          "upload_time_iso_8601": "2026-12-07T02:09:04.699772Z",
+          "url": "./matplotlib-3.10.8-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "numpy": {
+    "releases": {
+      "2.4.6": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "956056236a28ec2ee94b77227c2d63f1",
+            "sha256": "32959d4137cec8143d75016d029281df3d2e80a232896ed903c2b59e1c44ee9f"
+          },
+          "downloads": -1,
+          "filename": "numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "956056236a28ec2ee94b77227c2d63f1",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.11",
+          "size": 2918760,
+          "upload_time": "2026-12-07T02:06:37.828651Z",
+          "upload_time_iso_8601": "2026-12-07T02:06:37.828651Z",
+          "url": "./numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "packaging": {
+    "releases": {
+      "26.1": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "2afa5ae0c19a75d06e23a6f871a000f1",
+            "sha256": "f58ad9d3cde3f3051e3bc82df1db19ff0aa940439dfd5f5d470da61c5ea033bf"
+          },
+          "downloads": -1,
+          "filename": "packaging-26.1-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "2afa5ae0c19a75d06e23a6f871a000f1",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.8",
+          "size": 95852,
+          "upload_time": "2026-12-07T02:05:51.283713Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:51.283713Z",
+          "url": "./packaging-26.1-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "pandas": {
+    "releases": {
+      "3.0.2": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "3e40389ea6ecedb63b1de52bb1df5865",
+            "sha256": "99cef063109bb03956af3987b2351c4d6615060732597e224e9fc49ecd345392"
+          },
+          "downloads": -1,
+          "filename": "pandas-3.0.2-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "3e40389ea6ecedb63b1de52bb1df5865",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.11",
+          "size": 4177814,
+          "upload_time": "2026-12-07T02:07:15.945439Z",
+          "upload_time_iso_8601": "2026-12-07T02:07:15.945439Z",
+          "url": "./pandas-3.0.2-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "pillow": {
+    "releases": {
+      "12.2.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "15d22328d5155032cb66049cec707388",
+            "sha256": "18b0c6a423b9b9ffe0b6679f8ebe9dc619d557c5647bfda449583d276d79d422"
+          },
+          "downloads": -1,
+          "filename": "pillow-12.2.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "15d22328d5155032cb66049cec707388",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.10",
+          "size": 1037807,
+          "upload_time": "2026-12-07T02:06:02.083928Z",
+          "upload_time_iso_8601": "2026-12-07T02:06:02.083928Z",
+          "url": "./pillow-12.2.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "pyparsing": {
+    "releases": {
+      "3.3.2": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "3f824ff6a0117ff47a971c5be7eea5b6",
+            "sha256": "8c3e4bb64e23a66a4c9effc4a5a09a2aafc1db7d70b8451ba3ba5b7fe6d18dd2"
+          },
+          "downloads": -1,
+          "filename": "pyparsing-3.3.2-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "3f824ff6a0117ff47a971c5be7eea5b6",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.9",
+          "size": 122781,
+          "upload_time": "2026-12-07T02:05:31.775328Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:31.775328Z",
+          "url": "./pyparsing-3.3.2-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "python-dateutil": {
+    "releases": {
+      "2.9.0.post0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "4214466bc9d31205e00bba840f3a9c4b",
+            "sha256": "9c1d350424840e15c16450ac0b0d6007e908d266746b61d64760dd77263085af"
+          },
+          "downloads": -1,
+          "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "4214466bc9d31205e00bba840f3a9c4b",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+          "size": 229892,
+          "upload_time": "2026-12-07T02:05:22.095140Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:22.095140Z",
+          "url": "./python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "pytz": {
+    "releases": {
+      "2026.1.post1": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "10051a284f6e115b8b42cde6354236e9",
+            "sha256": "c8eaf8e55b79c2a7e765bdce5c1b84e05a43a585a16a00efadd96a0b7913914e"
+          },
+          "downloads": -1,
+          "filename": "pytz-2026.1.post1-py2.py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "10051a284f6e115b8b42cde6354236e9",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": null,
+          "size": 510489,
+          "upload_time": "2026-12-07T02:05:20.967118Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:20.967118Z",
+          "url": "./pytz-2026.1.post1-py2.py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "scikit-learn": {
+    "releases": {
+      "1.8.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "ada44363bd7ede163d0f4eaf49e3e81d",
+            "sha256": "3c6dcc1f2afc32ece85382261b794473b22a69f8c885968835147699febc2ea3"
+          },
+          "downloads": -1,
+          "filename": "scikit_learn-1.8.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "ada44363bd7ede163d0f4eaf49e3e81d",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.11",
+          "size": 4449200,
+          "upload_time": "2026-12-07T02:07:28.977712Z",
+          "upload_time_iso_8601": "2026-12-07T02:07:28.977712Z",
+          "url": "./scikit_learn-1.8.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "scipy": {
+    "releases": {
+      "1.18.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "c4329ce9197751df358a605f41b25910",
+            "sha256": "8512aee3e4b36b5a79523628d97d0d34612a366aecbb5b44a08c7ae45dd50d57"
+          },
+          "downloads": -1,
+          "filename": "scipy-1.18.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "c4329ce9197751df358a605f41b25910",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.12",
+          "size": 14029768,
+          "upload_time": "2026-12-07T02:12:42.848756Z",
+          "upload_time_iso_8601": "2026-12-07T02:12:42.848756Z",
+          "url": "./scipy-1.18.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "seaborn": {
+    "releases": {
+      "0.13.2": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "370853fdbfd32579c7c332af8ca89908",
+            "sha256": "636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987"
+          },
+          "downloads": -1,
+          "filename": "seaborn-0.13.2-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "370853fdbfd32579c7c332af8ca89908",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.8",
+          "size": 294914,
+          "upload_time": "2026-12-07T02:12:44.424793Z",
+          "upload_time_iso_8601": "2026-12-07T02:12:44.424793Z",
+          "url": "./seaborn-0.13.2-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "setuptools": {
+    "releases": {
+      "82.0.1": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "eac7a3f93dab9f8b7ab56afc4d1158a7",
+            "sha256": "5dc47f9c9e9da126476870464a9608a63134ed23a2fa587966e5091b736a338f"
+          },
+          "downloads": -1,
+          "filename": "setuptools-82.0.1-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "eac7a3f93dab9f8b7ab56afc4d1158a7",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.9",
+          "size": 756856,
+          "upload_time": "2026-12-07T02:05:30.415302Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:30.415302Z",
+          "url": "./setuptools-82.0.1-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "six": {
+    "releases": {
+      "1.17.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "32d6c830eca1aca53f3994807f00d525",
+            "sha256": "29edb1e328c61cad6ac21a2ff92c7d274a2b662eb7c12b2d147f04917b765ad6"
+          },
+          "downloads": -1,
+          "filename": "six-1.17.0-py2.py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "32d6c830eca1aca53f3994807f00d525",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*",
+          "size": 11050,
+          "upload_time": "2026-12-07T02:05:20.147102Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:20.147102Z",
+          "url": "./six-1.17.0-py2.py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "threadpoolctl": {
+    "releases": {
+      "3.6.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "ab35b655777d08f29c28f66eb94ead07",
+            "sha256": "317b1ec4423325c9c783d34145507c9304eb0b61f406c1a41db9a8776404843e"
+          },
+          "downloads": -1,
+          "filename": "threadpoolctl-3.6.0-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "ab35b655777d08f29c28f66eb94ead07",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.9",
+          "size": 18638,
+          "upload_time": "2026-12-07T02:05:22.727152Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:22.727152Z",
+          "url": "./threadpoolctl-3.6.0-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "xgboost": {
+    "releases": {
+      "2.1.4": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "abb3555154ba028b43bc508295504441",
+            "sha256": "4769879497e7b94d681b595dc53106e1d8364b530d7efb6fd18eaf64406bab1a"
+          },
+          "downloads": -1,
+          "filename": "xgboost-2.1.4-py3-none-pyemscripten_2026_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "abb3555154ba028b43bc508295504441",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.8",
+          "size": 704281,
+          "upload_time": "2026-12-07T02:05:31.843330Z",
+          "upload_time_iso_8601": "2026-12-07T02:05:31.843330Z",
+          "url": "./xgboost-2.1.4-py3-none-pyemscripten_2026_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  }
+}
