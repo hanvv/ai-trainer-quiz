@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-07T05:45:48.377720Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-07T02:12:58.245120Z",
+      "mimetype": null,
+      "name": "1.1.5.ipynb",
+      "path": "1.1.5/1.1.5.ipynb",
+      "size": 3548,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-07T05:45:48.377720Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-07T02:12:58.253120Z",
+      "mimetype": "text/csv",
+      "name": "vehicle_traffic_data.csv",
+      "path": "1.1.5/vehicle_traffic_data.csv",
+      "size": 52213,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-07T05:45:48.377720Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-07T05:45:48.377720Z",
+  "mimetype": null,
+  "name": "1.1.5",
+  "path": "1.1.5",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

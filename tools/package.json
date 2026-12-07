@@ -1,0 +1,8 @@
+{
+  "name": "ai-trainer-quiz-tools",
+  "private": true,
+  "description": "构建工具依赖（仅开发期使用，构建产物已提交）",
+  "dependencies": {
+    "word-extractor": "^1.0.4"
+  }
+}

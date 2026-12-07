@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-07T05:45:48.353720Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-07T02:12:58.153117Z",
+      "mimetype": null,
+      "name": "1.1.2.ipynb",
+      "path": "1.1.2/1.1.2.ipynb",
+      "size": 2998,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-07T05:45:48.357720Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-07T02:12:58.157118Z",
+      "mimetype": "text/csv",
+      "name": "sensor_data.csv",
+      "path": "1.1.2/sensor_data.csv",
+      "size": 604795,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-07T05:45:48.353720Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-07T05:45:48.353720Z",
+  "mimetype": null,
+  "name": "1.1.2",
+  "path": "1.1.2",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
